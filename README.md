@@ -4,7 +4,7 @@ Software developer in Victoria, BC building open-source tooling for coding agent
 
 ## Upstream Open Source
 
-45+ pull requests merged across 17 upstream repositories since Nov 2026, including [markedjs/marked#4508](https://github.com/markedjs/marked/pull/4508) (lexer fast-path dispatch and masking guards, 13–19% faster across all modes with bit-for-bit identical output), `e2e`, `vercel/nft`, `Jest`, `clean-css`, and `ts-morph`.
+Upstream contributions include [markedjs/marked#4508](https://github.com/markedjs/marked/pull/4508) (lexer fast-path dispatch and masking guards, 13–19% faster across all modes with bit-for-bit identical output), `e2e`, `vercel/nft`, `Jest`, `clean-css`, and `ts-morph`.
 
 ## Featured Projects
 
@@ -14,7 +14,9 @@ Software developer in Victoria, BC building open-source tooling for coding agent
 
 ## Background
 
-Factory Guild member, e2e ambassador, and CNCF LFX mentee on Project Copacetic (2024).
+- Factory Guild member
+- e2e ambassador
+- CNCF LFX mentee on Project Copacetic (2024)
 
 ---
 
